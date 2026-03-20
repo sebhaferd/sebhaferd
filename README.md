@@ -1,16 +1,19 @@
 ## Hi there 👋
 
 <!--
-**sebhaferd/sebhaferd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Sebastian Haferd
 
-Here are some ideas to get you started:
+ECE student at Carnegie Mellon University interested in robotics, autonomous systems, path planning, and algorithms.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+My interests include motion planning, embedded systems, control, and building software for real-world robotic applications. I enjoy working on problems involving autonomy, simulation, and intelligent decision-making, especially in C++ and Python.
+
+## Interests
+- Robotics
+- Path planning
+- Autonomous systems
+- Algorithms
+- Embedded systems
+- Control and simulation
+- C++
+- Python
 -->
