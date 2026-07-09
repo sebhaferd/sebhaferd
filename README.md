@@ -1,19 +1,9 @@
-## Hi there 👋
-
-<!--
 # Sebastian Haferd
 
-ECE student at Carnegie Mellon University interested in robotics, autonomous systems, path planning, and algorithms.
+ECE sophomore at Carnegie Mellon University, intended minor in Computer Science.
 
-My interests include motion planning, embedded systems, control, and building software for real-world robotic applications. I enjoy working on problems involving autonomy, simulation, and intelligent decision-making, especially in C++ and Python.
+I'm interested in systems programming, backend infrastructure, networking, and robotics. Most of my projects focus on building software from the ground up to better understand how systems work.
 
-## Interests
-- Robotics
-- Path planning
-- Autonomous systems
-- Algorithms
-- Embedded systems
-- Control and simulation
-- C++
-- Python
--->
+Currently building:
+- API Gateway Proxy in C++
+- Motion planning research in the CMU Biorobotics Lab
